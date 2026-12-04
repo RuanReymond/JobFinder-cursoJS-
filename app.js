@@ -56,7 +56,7 @@ app.get('/', (req, res) => {
 });
 
 app.get('/add.html', (req, res) => {
-    res.sendFile(path.join(__dirname, 'add.html'));
+    res.redirect('/jobs/add');
 });
 
 //jobs routes

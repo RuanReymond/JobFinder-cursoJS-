@@ -113,28 +113,40 @@ Campos da tabela `jobs`:
 
 ```text
 .
-├── app.js                  # Servidor Express, configuração do Handlebars e rota principal
-├── package.json
-├── db/
-│   └── connection.js       # Conexão Sequelize com SQLite (app.db)
-├── models/
-│   └── job.js              # Modelo de vaga
-├── routes/
-│   └── jobs.js             # Rotas de vagas (/jobs)
-├── views/
-│   ├── layouts/main.hbs    # Layout base (head, navbar e scripts)
-│   ├── index.hbs           # Home: busca e lista de vagas
-│   ├── add.hbs             # Formulário de nova vaga
-│   └── views.hbs           # Detalhes da vaga
-├── public/
-│   ├── css/styles.css      # Estilos e media queries
-│   └── img/                # Banner e logo de empresa
-└── docs/screenshots/       # Imagens usadas neste README
+|-- .gitignore
+|-- README.md
+|-- app.js
+|-- package.json
+|-- package-lock.json
+|-- db/
+|   `-- connection.js
+|-- models/
+|   `-- job.js
+|-- routes/
+|   `-- jobs.js
+|-- views/
+|   |-- layouts/main.hbs
+|   |-- index.hbs
+|   |-- add.hbs
+|   `-- views.hbs
+|-- public/
+|   |-- images/
+|   |   |-- banner-city.jpg
+|   |   `-- company.svg
+|   |-- pages/
+|   |   |-- index.html
+|   |   `-- add.html
+|   `-- styles/
+|       `-- styles.css
+|-- docs/screenshots/
+`-- postman/
 ```
+
+As páginas principais servidas pelo aplicativo usam os templates em `views/`. Os arquivos em `public/pages/` são versões HTML estáticas auxiliares; seus links e formulários apontam para as rotas do Express.
 
 ## Responsividade
 
-Os estilos ficam em `public/css/styles.css`, organizados por seção, com as cores centralizadas em variáveis CSS no topo do arquivo. Os breakpoints usados são:
+Os estilos ficam em `public/styles/styles.css`, organizados por seção, com as cores centralizadas em variáveis CSS no topo do arquivo. Os breakpoints usados são:
 
 | Largura | Ajustes principais |
 | --- | --- |

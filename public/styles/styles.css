@@ -145,7 +145,7 @@ img {
     padding: 72px max(6vw, 24px);
     background:
         linear-gradient(90deg, rgb(0 8 22 / 72%), rgb(0 18 45 / 50%), rgb(0 7 20 / 72%)),
-        url("/img/banner-city.jpg") center 48% / cover no-repeat;
+        url("/images/banner-city.jpg") center 48% / cover no-repeat;
     color: #fff;
     text-align: center;
 }
